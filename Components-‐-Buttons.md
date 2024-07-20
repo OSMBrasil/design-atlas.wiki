@@ -55,6 +55,7 @@ Radio buttons are interactive elements that allow users to select only one optio
 
 - Avoid using radio buttons if multiple selections are allowed; use checkboxes instead.
 - If the action is to trigger an immediate effect or action, consider using a button instead.
+
 ![radion buttons](https://github.com/user-attachments/assets/001dffd3-1f64-4d20-8919-27f279382653)
 
 # Toggle
